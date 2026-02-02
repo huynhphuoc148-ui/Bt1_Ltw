@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: red;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.banner {
+  width: 100%;
+  background: #fff;
+}
+
+.banner-inner {
+  width: 1200px;
+  height: 350px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.banner-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 25px;
+  padding: 25px 0;
+}
+
+.sidebar {
+  width: 22%;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  margin: 20px 0 10px;
+  color: #333;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  color: red;
+}
+
+.products {
+  width: 78%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  background: white;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: #f6f6f6;
+}
+
+.product h4 {
+  margin: 10px 0;
+  color: #c40000;
+  font-size: 15px;
+}
+
+.product p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.product button {
+  margin-top: 10px;
+  padding: 7px 14px;
+  background: #d10000;
+  color: white;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background: #a80000;
+}
+
+.footer {
+  background: #3a3a3a;
+  color: white;
+  padding: 20px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.footer-right img {
+  width: 24px;
+  margin-left: 15px;
+  cursor: pointer;
+}
